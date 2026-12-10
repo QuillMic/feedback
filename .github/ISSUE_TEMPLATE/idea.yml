@@ -1,0 +1,21 @@
+name: Idea
+description: Something QuillMic should do, or do differently.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is public. Leave out anything private.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you are trying to do
+      description: The task or the moment where QuillMic falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true
