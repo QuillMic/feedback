@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private message
+    url: https://quillmic.com/contact
+    about: A privacy request, a legal notice, a security report, or anything that should not be public.
+  - name: Troubleshooting
+    url: https://quillmic.com/manual#chapter-14
+    about: The usual causes when dictation, insertion or a permission is not working.
